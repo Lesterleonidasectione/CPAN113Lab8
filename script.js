@@ -39,3 +39,7 @@ addCourse(newCourse) {
 totalCourses() {
     return this.courses.length;
 }
+
+student.addCourse("Cybersecurity");
+console.log(student.courses);
+console.log(student.totalCourses());
