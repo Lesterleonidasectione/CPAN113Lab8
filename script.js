@@ -2,10 +2,18 @@ const student = {
     name: "Lester",
     age: 25,
     enrolled: true,
-    courses: ["JavaScript", "Web Development", "Databases"]
+    courses: ["JavaScript", "Web Development", "Databases"],
 
     displayInfo() {
     return `Student: ${this.name}, Age: ${this.age}`;
+    },
+
+    addCourse(newCourse) {
+    this.courses.push(newCourse);
+    },
+
+    totalCourses() {
+        return this.courses.length;
     }
 };
 
@@ -32,13 +40,6 @@ console.log(clonedStudent);
 const newCourses = ["Cloud Computing", "AI Fundamentals"];
 const mergedCourses = [...student.courses, ...newCourses];
 console.log(mergedCourses);
-addCourse(newCourse) {
-    this.courses.push(newCourse);
-}
-
-totalCourses() {
-    return this.courses.length;
-}
 
 student.addCourse("Cybersecurity");
 console.log(student.courses);
