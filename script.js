@@ -18,3 +18,10 @@ console.log(jsonString);
 
 const parsedStudent = JSON.parse(jsonString);
 console.log(parsedStudent);
+
+const { name, courses } = student;
+console.log(name, courses);
+
+const scores = [85, 92, 78, 90];
+const [firstScore, secondScore] = scores;
+console.log(firstScore, secondScore);
