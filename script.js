@@ -12,3 +12,9 @@ const student = {
 console.log(student.name);
 console.log(student.age);
 console.log(student.displayInfo());
+
+const jsonString = JSON.stringify(student);
+console.log(jsonString);
+
+const parsedStudent = JSON.parse(jsonString);
+console.log(parsedStudent);
