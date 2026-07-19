@@ -25,3 +25,10 @@ console.log(name, courses);
 const scores = [85, 92, 78, 90];
 const [firstScore, secondScore] = scores;
 console.log(firstScore, secondScore);
+
+const clonedStudent = { ...student, graduationYear: 2026 };
+console.log(clonedStudent);
+
+const newCourses = ["Cloud Computing", "AI Fundamentals"];
+const mergedCourses = [...student.courses, ...newCourses];
+console.log(mergedCourses);
