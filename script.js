@@ -32,3 +32,10 @@ console.log(clonedStudent);
 const newCourses = ["Cloud Computing", "AI Fundamentals"];
 const mergedCourses = [...student.courses, ...newCourses];
 console.log(mergedCourses);
+addCourse(newCourse) {
+    this.courses.push(newCourse);
+}
+
+totalCourses() {
+    return this.courses.length;
+}
