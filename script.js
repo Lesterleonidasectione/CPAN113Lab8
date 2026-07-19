@@ -8,3 +8,7 @@ const student = {
     return `Student: ${this.name}, Age: ${this.age}`;
     }
 };
+
+console.log(student.name);
+console.log(student.age);
+console.log(student.displayInfo());
