@@ -43,3 +43,6 @@ totalCourses() {
 student.addCourse("Cybersecurity");
 console.log(student.courses);
 console.log(student.totalCourses());
+
+const averageScore = scores.reduce((sum, score) => sum + score, 0) / scores.length;
+console.log("Average Score:", averageScore);
